@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "updated_at": "2025-01-05T12:00:00Z",
+  "categories": [
+    {
+      "id": "portable-stroller",
+      "name": "휴대용 유모차",
+      "icon": "🚼",
+      "description": "가볍고 휴대가 편리한 유모차",
+      "product_count": 0,
+      "file_path": "portable-stroller.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "deluxe-stroller",
+      "name": "디럭스 유모차",
+      "icon": "🚼",
+      "description": "안정성과 편의성이 뛰어난 유모차",
+      "product_count": 0,
+      "file_path": "deluxe-stroller.json",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "hybrid-stroller",
+      "name": "절충형 유모차",
+      "icon": "🚼",
+      "description": "휴대성과 안정성의 균형",
+      "product_count": 0,
+      "file_path": "hybrid-stroller.json",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "baby-bottle",
+      "name": "젖병",
+      "icon": "🍼",
+      "description": "다양한 소재와 용량의 젖병",
+      "product_count": 0,
+      "file_path": "baby-bottle.json",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "nipple",
+      "name": "젖꼭지",
+      "icon": "🍼",
+      "description": "아기 월령에 맞는 젖꼭지",
+      "product_count": 0,
+      "file_path": "nipple.json",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "formula",
+      "name": "분유",
+      "icon": "🥛",
+      "description": "성장 단계별 분유",
+      "product_count": 0,
+      "file_path": "formula.json",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "formula-pot",
+      "name": "분유포트",
+      "icon": "☕",
+      "description": "따뜻한 물을 유지하는 분유포트",
+      "product_count": 0,
+      "file_path": "formula-pot.json",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "bouncer",
+      "name": "바운서",
+      "icon": "🪑",
+      "description": "아기를 달래주는 바운서",
+      "product_count": 0,
+      "file_path": "bouncer.json",
+      "order": 8,
+      "enabled": true
+    },
+    {
+      "id": "anti-reflux-cushion",
+      "name": "역류방지쿠션",
+      "icon": "🛏️",
+      "description": "편안한 수면을 위한 쿠션",
+      "product_count": 0,
+      "file_path": "anti-reflux-cushion.json",
+      "order": 9,
+      "enabled": true
+    }
+  ]
+}
